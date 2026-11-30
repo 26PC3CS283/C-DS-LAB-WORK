@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    int n;
+    printf("enter a number: ");
+    scanf("%d", &n);
+
+    printf("%d is last digit of %d\n", n % 10, n);
+    printf("%d is last 2 digits of %d\n", n % 100, n);
+    printf("%d is last 3 digits of %d\n", n % 1000, n);
+    return 0;
+}
