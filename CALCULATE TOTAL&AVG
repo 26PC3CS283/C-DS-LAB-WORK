@@ -2,7 +2,6 @@
 int main() {
     int n1, n2, n3, tot;
     float avg;
-
     printf("enter marks of three subjects: ");
     scanf("%d%d%d", &n1, &n2, &n3);
 
