@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main() {
+    int i;
+    printf("enter a value: ");
+    scanf("%d", &i);
+
+    printf("original: %d\n", i);
+    printf("post-increment (i++): %d\n", i++);
+    printf("after post-increment: %d\n", i);
+    printf("pre-increment (++i): %d\n", ++i);
+    printf("pre-decrement (--i): %d\n", --i);
+    printf("post-decrement (i--): %d\n", i--);
+    printf("final value of i: %d\n", i);
+
+    return 0;
+}
