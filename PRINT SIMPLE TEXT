@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main() {
+    printf("VENI SUVARCHITHA");
+    printf("%d", 100);
+    printf("%f", 9.90);
+    printf("%c", 'A');
+    printf("%d%d%c", 10, 70, 'g');
+    printf("NUMBER IS: %d", 80);
+    printf("A+B*C-D");
+    printf("%d", 2 + 3 + 4);
+    printf("PRAGATI\b\b\tUNIVERSITY");
+    return 0;
+}
