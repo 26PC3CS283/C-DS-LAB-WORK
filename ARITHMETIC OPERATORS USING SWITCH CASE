@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main() {
+    int a, b, choice;
+    printf("Enter a & b values: ");
+    scanf("%d%d", &a, &b);
+
+    printf("Enter your choice:\n1: add\n2: sub\n3: mul\n4: div\n5: mod\n");
+    scanf("%d", &choice);
+
+    switch (choice) {
+        case 1:
+            printf("add value is: %d\n", a + b);
+            break;
+        case 2:
+            printf("sub value is: %d\n", a - b);
+            break;
+        case 3:
+            printf("mul value is: %d\n", a * b);
+            break;
+        case 4:
+            printf("div value is: %d\n", a / b);
+            break;
+        case 5:
+            printf("mod value is: %d\n", a % b);
+            break;
+        default:
+            printf("invalid choice\n");
+    }
+    return 0;
+}
