@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main() {
+    int number;
+    printf("Enter the number: ");
+    scanf("%d", &number);
+
+    if (number == 0)
+        printf("number is zero\n");
+    else if (number < 0 && number % 2 != 0)
+        printf("number is neg and odd\n");
+    else if (number < 0 && number % 2 == 0)
+        printf("number is neg & even\n");
+    else if (number > 0 && number % 2 != 0)
+        printf("number is pos & odd\n");
+    else
+        printf("number is pos & even\n");
+
+    return 0;
+}
